@@ -1,0 +1,192 @@
+{
+    "releases": [
+        {
+            "release_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/tag/jdk-21.0.13.10",
+            "release_name": "jdk-21.0.13.10",
+            "last_updated_timestamp": "2026-12-23T18:21:11Z",
+            "binaries": [
+                {
+                    "os": "linux",
+                    "architecture": "x64",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_x64_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_x64_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "84811b623b4fd0fa081bd0b5bab1050bbd2acae38d3bd55c87838ad5b35d8030",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_x64_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_x64_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "x64",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_x64_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_x64_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "1e13c5f814dd1c68bf3525b9549f24c1e800578568d937e668b1b9813920d30b",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_x64_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_x64_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "s390x",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_s390x_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_s390x_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "31ea713c98b8d37c5cd97fdaf9520f8a9697b4e19aace97bdde1a15e42eb057e",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_s390x_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_s390x_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "s390x",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_s390x_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_s390x_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "331fa3652d3f23c0c4d21d47beb60f3e5743d37eaa040a3a0561599736f65c2e",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_s390x_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_s390x_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "ppc64le",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_ppc64le_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_ppc64le_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "2082e7afa7b9659790381ed6828004bd8f8a44ff6eb793c992a0155f82df04eb",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_ppc64le_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_ppc64le_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "ppc64le",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_ppc64le_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_ppc64le_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "35398b95228768c3c14c1a9e9bc16d2a454ba744bce006360d765faf47deb339",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_ppc64le_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_ppc64le_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "aarch64",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_aarch64_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_aarch64_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "5654600e30ecfc22ad1f2db8f3a2e18dd76f0420128cb92bb9cbb08c4c2f2a15",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_aarch64_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_aarch64_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "aarch64",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_aarch64_linux_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_aarch64_linux_21.0.13.10.tar.gz",
+                        "sha256sum": "4d721319265d4d86070614ff7e30ce89149b572e573da17b876d27b0cf5c53da",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_aarch64_linux_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_aarch64_linux_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "aix",
+                    "architecture": "ppc64",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_ppc64_aix_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_ppc64_aix_21.0.13.10.tar.gz",
+                        "sha256sum": "f7f29dee5822d51ccf1d0c2377998f0b9165bb10f8b76cadcd4529e3695870a6",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_ppc64_aix_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jdk_ppc64_aix_21.0.13.10.tap.zip"
+                },
+                {
+                    "os": "aix",
+                    "architecture": "ppc64",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_ppc64_aix_21.0.13.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_ppc64_aix_21.0.13.10.tar.gz",
+                        "sha256sum": "26722be80228afbc785c8dbba7f28e81812af35442c5490bc4ca43a37bbe4eb6",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_ppc64_aix_21.0.13.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:11Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-certified-jre_ppc64_aix_21.0.13.10.tap.zip"
+                }
+            ],
+            "vendor": "ibm",
+            "openjdk_version_data": {
+                "major": 21,
+                "minor": 0,
+                "security": 13,
+                "patch": 10,
+                "pre": null,
+                "build": 2,
+                "optional": null,
+                "openjdk_version": "21.0.13.1+2.0"
+            }
+        }
+    ]
+}

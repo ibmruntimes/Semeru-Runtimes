@@ -1,0 +1,192 @@
+{
+    "releases": [
+        {
+            "release_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/tag/jdk-11.0.33.10",
+            "release_name": "jdk-11.0.33.10",
+            "last_updated_timestamp": "2026-12-23T18:21:09Z",
+            "binaries": [
+                {
+                    "os": "linux",
+                    "architecture": "x64",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_x64_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_x64_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "41d141be8b31cb6be7effb603b9bf57df8cb4b58bd3ab14c3e9c9f83bcf5371a",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_x64_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_x64_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "x64",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_x64_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_x64_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "1965e2455288f24aed3a369e1c94a43cd52af0d808f767c92e0effc2114de7f2",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_x64_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_x64_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "s390x",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_s390x_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_s390x_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "7c88c8953a2957c9225348e5c674301684e68aab117a9898bd039a2de306e709",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_s390x_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_s390x_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "s390x",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_s390x_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_s390x_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "1dcd706db31106f7f5230b6d8f343da6c4047a9add43102190ba1dc8f4817fc2",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_s390x_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_s390x_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "ppc64le",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_ppc64le_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_ppc64le_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "34435e3093ff8308423c6a8ddda103ceba9c8332c522a2448d889322af87a90e",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_ppc64le_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_ppc64le_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "ppc64le",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_ppc64le_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_ppc64le_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "5daf1dc2cf2df84f18ae50d1378cbb3fc2719c2bc2bbfbe26bf01aadbbae7829",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_ppc64le_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_ppc64le_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "aarch64",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_aarch64_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_aarch64_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "7b8cc910fd8b81465491428d7588d21335c0889ec6f98e609bcc0e11e1836dd7",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_aarch64_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_aarch64_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "linux",
+                    "architecture": "aarch64",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_aarch64_linux_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_aarch64_linux_11.0.33.10.tar.gz",
+                        "sha256sum": "00a9735a4c1b987b714902672070f2ff0c4fe78c6beb703b3f1ca548ade9fe09",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_aarch64_linux_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_aarch64_linux_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "aix",
+                    "architecture": "ppc64",
+                    "image_type": "jdk",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jdk_ppc64_aix_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_ppc64_aix_11.0.33.10.tar.gz",
+                        "sha256sum": "371e9b8ac0c03cecdb41036bed80e9e36b6e8f6904bcc82df5a7c343aee8d128",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_ppc64_aix_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jdk_ppc64_aix_11.0.33.10.tap.zip"
+                },
+                {
+                    "os": "aix",
+                    "architecture": "ppc64",
+                    "image_type": "jre",
+                    "jvm_impl": "openj9",
+                    "package": {
+                        "name": "ibm-semeru-certified-jre_ppc64_aix_11.0.33.10.tar.gz",
+                        "link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_ppc64_aix_11.0.33.10.tar.gz",
+                        "sha256sum": "23582485f643e66873c4bdb50c7e02d7f13f172bef3fff9a4797c4dc36ed7753",
+                        "sha256sum_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_ppc64_aix_11.0.33.10.tar.gz.sha256.txt"
+                    },
+                    "timestamp": "2026-12-23T18:21:09Z",
+                    "scm_ref": "v0.63.1-release",
+                    "openjdk_scm_ref": "v0.63.1-release",
+                    "distribution": "semeru",
+                    "aqavit_results_link": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-certified-jre_ppc64_aix_11.0.33.10.tap.zip"
+                }
+            ],
+            "vendor": "ibm",
+            "openjdk_version_data": {
+                "major": 11,
+                "minor": 0,
+                "security": 33,
+                "patch": 10,
+                "pre": null,
+                "build": 1,
+                "optional": null,
+                "openjdk_version": "11.0.33.1+1.0"
+            }
+        }
+    ]
+}

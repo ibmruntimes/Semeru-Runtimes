@@ -2,6 +2,7 @@
 	"schema_version": "1.0.0",
 	"indexes": [],
 	"releases": [
+		"jdk_21_0_13_10_openj9_0_63_1_0.json",
 		"jdk_21_0_13_0_openj9_0_63_0_0.json",
 		"jdk_21_0_12_15_openj9_0_61_0_0.json",
 		"jdk_21_0_12_1_1_openj9_0_61_0_0.json",
